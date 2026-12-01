@@ -4,7 +4,7 @@ from Error import DeckError
 
 
 def main():
-    record = {"승리": 0, "패배": 0, "무효": 0}
+    record = {"승리": 0, "패배": 0, "무승부": 0}
     first = 0
 
     while True:

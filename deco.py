@@ -15,11 +15,16 @@ def cards(hand, hidden=False):
 def show(player, computer, record, message="", reveal=False):
     print("\n" * 20)
     print("========== BLACKJACK ==========")
-    print(f"누적: {record['승리']}승 {record['패배']}패 | 무효 {record['무효']}판")
-    total = str(score(computer.hand)) if reveal else "?"
+    print(f"누적: {record['승리']}승 {record['패배']}패 | 무승부 {record['무승부']}판")
+    if reveal:
+        total = str(score(computer.hand))
+    else:
+        total = str(score(computer.hand[1:])) + " + ?"
+
     state = "멈춤" if computer.stop else "진행"
     print(f"\n컴퓨터 | 합계 {total} | {state}")
     print(cards(computer.hand, hidden=not reveal))
+
     state = "멈춤" if player.stop else "진행"
     print(f"\n플레이어 | 합계 {score(player.hand)} | {state}")
     print(cards(player.hand))
