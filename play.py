@@ -4,12 +4,6 @@ from Error import ActionError
 from Operator.calculator import action
 from RulePKG.Main_rule import result
 
-import deco
-from init import Card, Player
-from Error import ActionError
-from Operator.calculator import action
-from RulePKG.Main_rule import result
-
 
 def play(record, first=0):
     cards = Card()
