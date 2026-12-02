@@ -3,7 +3,7 @@ from Error import ActionError, DeckError
 
 class Card:
     def __init__(self):
-        self.cards = [(s,n) for s in range(2) for n in range(13)]
+        self.cards = [(s,n) for s in range(2) for n in range(1,14)]
         random.shuffle(self.cards)
 
     def draw(self):
