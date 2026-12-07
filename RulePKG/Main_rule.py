@@ -3,8 +3,10 @@ def score(hand):
     for card in hand:
         n = card[1]
         if n > 10:
-            n = 10
-        nums.append(n)
+            nums.append(10)
+        else:
+            nums.append(n)
+            
     total = sum(nums)
 
     if 1 in nums and total + 10 <= 21:
